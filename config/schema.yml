@@ -1,0 +1,84 @@
+dataset:
+  name: credit_card_fraud
+  description: Transactions cartes bancaires avec fraude (dataset public)
+
+primary_key:
+  - transaction_id
+
+time:
+  event_time:
+    type: datetime
+    description: Timestamp de l'événement (temps relatif converti)
+
+target:
+  name: is_fraud
+  type: int
+  values: [0, 1]
+  description: 1 = fraude, 0 = transaction normale
+
+features:
+  numerical:
+    - name: amount
+      type: float
+      description: Montant de la transaction
+
+    - name: V1
+      type: float
+    - name: V2
+      type: float
+    - name: V3
+      type: float
+    - name: V4
+      type: float
+    - name: V5
+      type: float
+    - name: V6
+      type: float
+    - name: V7
+      type: float
+    - name: V8
+      type: float
+    - name: V9
+      type: float
+    - name: V10
+      type: float
+    - name: V11
+      type: float
+    - name: V12
+      type: float
+    - name: V13
+      type: float
+    - name: V14
+      type: float
+    - name: V15
+      type: float
+    - name: V16
+      type: float
+    - name: V17
+      type: float
+    - name: V18
+      type: float
+    - name: V19
+      type: float
+    - name: V20
+      type: float
+    - name: V21
+      type: float
+    - name: V22
+      type: float
+    - name: V23
+      type: float
+    - name: V24
+      type: float
+    - name: V25
+      type: float
+    - name: V26
+      type: float
+    - name: V27
+      type: float
+    - name: V28
+      type: float
+
+rules:
+  - event_time must_not_be_null
+  - is_fraud must_be_in [0, 1]
